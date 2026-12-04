@@ -1,0 +1,5 @@
+-- Least privilege roles
+CREATE ROLE app_read NOLOGIN;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO app_read;
+CREATE ROLE app_write NOLOGIN;
+GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO app_write;

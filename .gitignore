@@ -1,0 +1,19 @@
+# Binaries
+sqlguard
+sqlguard.exe
+*.exe
+*.out
+
+# Generated/local
+/sqlguard.json
+/db/
+/migrations/
+/schema.sql
+/roles.sql
+/SECURITY.md
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
